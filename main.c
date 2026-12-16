@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Objective
 
 - The purpose of this lab is to capture an analog signal on the STM32’s AN0 (A-to-D channel 0) and simultaneously reconstruct it using two different methods: direct digital-to-analog conversion (DAC) and Pulse Width Modulation (PWM). Finally, you will apply filters to observe how these discrete and modulated signals can be smoothed back into the original analog input.
@@ -39,3 +40,8 @@ Now, we will represent the same captured analog signal using a digital pulse.
 ## 5️⃣ Challenge (Optional)
 
 - Modify your program to generate a second, inverted signal. Output the original signal on DAC Channel 1, and apply a 180∘ phase shift to the data before sending it out on DAC Channel 2. Hint: How can you mathematically invert a 12-bit number range? Take a screenshot of the two mirrored signals.
+=======
+//like assigmen 9 
+configure EXTII9 AMD EXTII9 TP TRIGGER INTERUPTS TO FA;INNG EDGE MAINTAIN AS SIGNED COUNTER VARIABLR INITLITALZE TO 0 AND BOUNDED STICTLYBETWEEN 0 AND 10 PRESSING SW2 INCREMEANTES COUNTER BY 1 XAPPED AT 10 SW1 DECREMENTS COUNTER BY 1 
+//WHENEVER VOUNTER PRIMT ITS VALUE TP DEBUG ERMINAL AS TWO DIGITS OVERWRITIMG THE SAME LINE 
+>>>>>>> d4c2f2254b700e561bc60981fcdfb30eb6a83659
